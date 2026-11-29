@@ -1,0 +1,223 @@
+1
+00:00:12,199 --> 00:00:16,199
+[NARRATOR] Beneath the light of a forgotten lamp lies a kingdom of plastic.
+
+2
+00:00:16,699 --> 00:00:20,699
+[NARRATOR] One hundred and five inhabitants. One hundred and five keys.
+
+3
+00:00:21,199 --> 00:00:24,699
+[NARRATOR] They call it… AZERTY.
+
+4
+00:00:26,199 --> 00:00:31,199
+[THE CURSOR] I blink… therefore I am.
+
+5
+00:00:34,899 --> 00:00:38,399
+[NARRATOR] But one morning, nothing could be written anymore.
+
+6
+00:00:38,899 --> 00:00:43,399
+[ESC] Cancel everything! I close, I flee, I make windows vanish…
+
+7
+00:00:43,700 --> 00:00:47,200
+[ESC] …but an empty kingdom, I don't know how to fill.
+
+8
+00:00:47,899 --> 00:00:51,899
+[ENTER] I am Enter. I confirm, and I start a new line.
+
+9
+00:00:52,200 --> 00:00:55,899
+[ENTER] But to confirm anything… first, we need words.
+
+10
+00:00:58,099 --> 00:01:02,599
+[SPACE] I am Space. I draw nothing: I separate words.
+
+11
+00:01:02,899 --> 00:01:06,899
+[SPACE] Without me… everythingwouldbeonebigscream.
+
+12
+00:01:07,599 --> 00:01:11,599
+[TAB] And I'm Tab: I make the cursor leap from field to field!
+
+13
+00:01:11,899 --> 00:01:15,599
+[TAB] Next! Next! Next!
+
+14
+00:01:17,299 --> 00:01:21,299
+[SHIFT] Hold me down, and a letter becomes a capital.
+
+15
+00:01:21,599 --> 00:01:25,799
+[SHIFT] I also wake the top of every key: numbers, full stop, slash.
+
+16
+00:01:26,799 --> 00:01:31,299
+[CAPS LOCK] I SHOUT! I AM CAPS LOCK!
+
+17
+00:01:31,599 --> 00:01:35,000
+[CAPS LOCK] PEOPLE FORGET I'M ON… AND REGRET IT.
+
+18
+00:01:36,000 --> 00:01:39,000
+[SHIFT] …Gently.
+
+19
+00:01:40,500 --> 00:01:44,000
+[BACKSPACE] I erase to the left: what was just written.
+
+20
+00:01:44,500 --> 00:01:48,500
+[DELETE] I erase to the right: whatever follows the cursor.
+
+21
+00:01:49,500 --> 00:01:53,500
+[BACKSPACE] We don't destroy.
+
+22
+00:01:54,000 --> 00:01:58,000
+[DELETE] We let you fix things.
+
+23
+00:01:59,700 --> 00:02:02,700
+[CTRL] Alone, I do nothing. I combine.
+
+24
+00:02:03,200 --> 00:02:06,700
+[ALT] I travel between windows.
+
+25
+00:02:07,200 --> 00:02:11,699
+[ALTGR] And I, AltGr, open the third floor of the keys…
+
+26
+00:02:12,000 --> 00:02:15,400
+[ALTGR] …the at sign, the euro, the brackets. The hidden treasure.
+
+27
+00:02:15,800 --> 00:02:19,800
+[CTRL] Ctrl + C, I copy. Ctrl + V, I paste.
+
+28
+00:02:22,900 --> 00:02:27,400
+[THE ACCENTS] We are the accents: é, è, ç, à, ù.
+
+29
+00:02:27,700 --> 00:02:31,200
+[THE ACCENTS] Without us, “où” (where) would become “ou” (or).
+
+30
+00:02:31,400 --> 00:02:34,900
+[THE ACCENTS] We are the soul of French.
+
+31
+00:02:35,400 --> 00:02:37,099
+[COMMA] I breathe.
+
+32
+00:02:37,400 --> 00:02:38,900
+[FULL STOP] I end.
+
+33
+00:02:39,200 --> 00:02:41,300
+[QUESTION MARK] And me… I wonder?
+
+34
+00:02:42,099 --> 00:02:46,599
+[THE ARROWS] Up, down, left, right. We move the cursor without erasing a thing.
+
+35
+00:02:47,599 --> 00:02:51,599
+[HOME] Home: I take you back to the start of the line.
+
+36
+00:02:51,900 --> 00:02:55,400
+[END] End: I take you to the very end… of the line.
+
+37
+00:02:56,099 --> 00:02:59,900
+[PAGE UP / DOWN] And we turn the pages. Previous… next.
+
+38
+00:03:01,299 --> 00:03:05,299
+[F1] F1: help! I summon the help pages.
+
+39
+00:03:05,799 --> 00:03:10,099
+[THE SENTINELS] F5, I refresh. F11, full screen. F12, the tools.
+
+40
+00:03:10,799 --> 00:03:14,799
+[PRINT SCREEN] And I, Print Screen, capture the moment…
+
+41
+00:03:16,399 --> 00:03:19,199
+[PRINT SCREEN] …forever.
+
+42
+00:03:19,799 --> 00:03:22,799
+[NARRATOR] Then came the Shadow.
+
+43
+00:03:23,199 --> 00:03:26,599
+[NARRATOR] Three heads. One single move.
+
+44
+00:03:27,499 --> 00:03:31,799
+[THE SHADOW] TASK MANAGER. END TASK.
+
+45
+00:03:32,299 --> 00:03:36,999
+[THE SHADOW] EVERYTHING MUST STOP.
+
+46
+00:03:40,399 --> 00:03:45,199
+[THE CURSOR] I'm… fading…
+
+47
+00:03:49,399 --> 00:03:52,599
+[ENTER] There's one combination left.
+
+48
+00:03:53,399 --> 00:03:54,999
+[CTRL] Ctrl…
+
+49
+00:03:55,399 --> 00:03:56,999
+[Z] …Z.
+
+50
+00:03:58,899 --> 00:04:03,899
+[NARRATOR] Ctrl + Z. Undo. The kingdom rebuilds itself, brick by brick.
+
+51
+00:04:04,899 --> 00:04:10,199
+[Z] I'm not the last letter. I am the right to make mistakes.
+
+52
+00:04:13,599 --> 00:04:15,599
+[CTRL] Ctrl + S.
+
+53
+00:04:16,099 --> 00:04:19,399
+[NARRATOR] And the kingdom was saved.
+
+54
+00:04:20,599 --> 00:04:24,099
+[SPACE] No key is useless.
+
+55
+00:04:24,599 --> 00:04:28,799
+[ENTER] There are only roles we haven't understood yet.
+
+56
+00:04:30,099 --> 00:04:35,599
+[NARRATOR] One hundred and five keys. One sentence left to write: yours.

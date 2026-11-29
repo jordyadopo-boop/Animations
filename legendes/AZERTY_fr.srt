@@ -1,0 +1,223 @@
+1
+00:00:12,199 --> 00:00:16,199
+[NARRATEUR] Sous la lumière d'une lampe oubliée, il existe un royaume de plastique.
+
+2
+00:00:16,699 --> 00:00:20,699
+[NARRATEUR] Cent cinq habitantes. Cent cinq touches.
+
+3
+00:00:21,199 --> 00:00:24,699
+[NARRATEUR] On l'appelle… AZERTY.
+
+4
+00:00:26,199 --> 00:00:31,199
+[LE CURSEUR] Je clignote… donc j'existe.
+
+5
+00:00:34,899 --> 00:00:38,399
+[NARRATEUR] Mais un matin, plus rien ne s'écrivait.
+
+6
+00:00:38,899 --> 00:00:43,399
+[ÉCHAP] Annulez tout ! Je ferme, je fuis, je fais disparaître les fenêtres…
+
+7
+00:00:43,700 --> 00:00:47,200
+[ÉCHAP] …mais un royaume vide, je ne sais pas le remplir.
+
+8
+00:00:47,899 --> 00:00:51,899
+[ENTRÉE] Moi, Entrée, je valide et je passe à la ligne.
+
+9
+00:00:52,200 --> 00:00:55,899
+[ENTRÉE] Mais pour valider… il faut d'abord des mots.
+
+10
+00:00:58,099 --> 00:01:02,599
+[ESPACE] Je suis Espace. Je ne dessine rien : je sépare les mots.
+
+11
+00:01:02,899 --> 00:01:06,899
+[ESPACE] Sans moi… toutneseraitquunseulcri.
+
+12
+00:01:07,599 --> 00:01:11,599
+[TAB] Et moi, Tabulation : je fais bondir le curseur de case en case !
+
+13
+00:01:11,899 --> 00:01:15,599
+[TAB] Suivant ! Suivant ! Suivant !
+
+14
+00:01:17,299 --> 00:01:21,299
+[MAJ] Maintiens-moi, et une lettre devient majuscule.
+
+15
+00:01:21,599 --> 00:01:25,799
+[MAJ] Je réveille aussi le haut des touches : les chiffres, le point, la barre oblique.
+
+16
+00:01:26,799 --> 00:01:31,299
+[VERR. MAJ] MOI, JE CRIE ! JE SUIS VERROUILLAGE MAJUSCULE !
+
+17
+00:01:31,599 --> 00:01:35,000
+[VERR. MAJ] ON M'OUBLIE ALLUMÉ… ET ON LE REGRETTE.
+
+18
+00:01:36,000 --> 00:01:39,000
+[MAJ] …Doucement.
+
+19
+00:01:40,500 --> 00:01:44,000
+[RETOUR ARRIÈRE] J'efface à gauche : ce qui vient d'être écrit.
+
+20
+00:01:44,500 --> 00:01:48,500
+[SUPPR] Moi, j'efface à droite : ce qui suit le curseur.
+
+21
+00:01:49,500 --> 00:01:53,500
+[RETOUR ARRIÈRE] Nous ne détruisons pas.
+
+22
+00:01:54,000 --> 00:01:58,000
+[SUPPR] Nous permettons de corriger.
+
+23
+00:01:59,700 --> 00:02:02,700
+[CTRL] Seul, je ne fais rien. Je combine.
+
+24
+00:02:03,200 --> 00:02:06,700
+[ALT] Moi, je voyage entre les fenêtres.
+
+25
+00:02:07,200 --> 00:02:11,699
+[ALTGR] Et moi, AltGr, j'ouvre le troisième étage des touches…
+
+26
+00:02:12,000 --> 00:02:15,400
+[ALTGR] …l'arobase, l'euro, les crochets. Le trésor caché.
+
+27
+00:02:15,800 --> 00:02:19,800
+[CTRL] Ctrl + C, je copie. Ctrl + V, je colle.
+
+28
+00:02:22,900 --> 00:02:27,400
+[LES ACCENTS] Nous sommes les accents : é, è, ç, à, ù.
+
+29
+00:02:27,700 --> 00:02:31,200
+[LES ACCENTS] Sans nous, « où » deviendrait « ou ».
+
+30
+00:02:31,400 --> 00:02:34,900
+[LES ACCENTS] Nous sommes l'âme du français.
+
+31
+00:02:35,400 --> 00:02:37,099
+[VIRGULE] Je respire.
+
+32
+00:02:37,400 --> 00:02:38,900
+[POINT] Je termine.
+
+33
+00:02:39,200 --> 00:02:41,300
+[POINT D'INTERROGATION] Et moi… je doute ?
+
+34
+00:02:42,099 --> 00:02:46,599
+[LES FLÈCHES] Haut, bas, gauche, droite. Nous déplaçons le curseur sans rien effacer.
+
+35
+00:02:47,599 --> 00:02:51,599
+[DÉBUT] Début : je vous ramène au commencement de la ligne.
+
+36
+00:02:51,900 --> 00:02:55,400
+[FIN] Fin : je vous emmène au bout… de la ligne.
+
+37
+00:02:56,099 --> 00:02:59,900
+[PAGES] Et nous, on tourne les pages. Précédente… suivante.
+
+38
+00:03:01,299 --> 00:03:05,299
+[F1] F1 : au secours ! J'appelle l'aide.
+
+39
+00:03:05,799 --> 00:03:10,099
+[LES SENTINELLES] F5, je rafraîchis. F11, plein écran. F12, les outils.
+
+40
+00:03:10,799 --> 00:03:14,799
+[IMPR. ÉCRAN] Et moi, Impr. écran, je capture l'instant…
+
+41
+00:03:16,399 --> 00:03:19,199
+[IMPR. ÉCRAN] …pour l'éternité.
+
+42
+00:03:19,799 --> 00:03:22,799
+[NARRATEUR] Alors vint l'Ombre.
+
+43
+00:03:23,199 --> 00:03:26,599
+[NARRATEUR] Trois têtes. Un seul geste.
+
+44
+00:03:27,499 --> 00:03:31,799
+[L'OMBRE] GESTIONNAIRE DES TÂCHES. FIN DE TÂCHE.
+
+45
+00:03:32,299 --> 00:03:36,999
+[L'OMBRE] TOUT DOIT S'ARRÊTER.
+
+46
+00:03:40,399 --> 00:03:45,199
+[LE CURSEUR] Je… m'éteins…
+
+47
+00:03:49,399 --> 00:03:52,599
+[ENTRÉE] Il reste une combinaison.
+
+48
+00:03:53,399 --> 00:03:54,999
+[CTRL] Ctrl…
+
+49
+00:03:55,399 --> 00:03:56,999
+[Z] …Z.
+
+50
+00:03:58,899 --> 00:04:03,899
+[NARRATEUR] Ctrl + Z. Annuler. Le royaume se reconstruit, brique par brique.
+
+51
+00:04:04,899 --> 00:04:10,199
+[Z] Je ne suis pas la dernière lettre. Je suis le droit à l'erreur.
+
+52
+00:04:13,599 --> 00:04:15,599
+[CTRL] Ctrl + S.
+
+53
+00:04:16,099 --> 00:04:19,399
+[NARRATEUR] Et le royaume fut sauvegardé.
+
+54
+00:04:20,599 --> 00:04:24,099
+[ESPACE] Aucune touche ne sert à rien.
+
+55
+00:04:24,599 --> 00:04:28,799
+[ENTRÉE] Il n'y a que des rôles qu'on n'a pas encore compris.
+
+56
+00:04:30,099 --> 00:04:35,599
+[NARRATEUR] Cent cinq touches. Une seule phrase reste à écrire : la vôtre.
