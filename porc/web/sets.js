@@ -103,6 +103,10 @@ function cardEnd(K, a) {
 // ======================= 1. LA VILLE (tout le monde mange du porc)
 SETS.ville = () => {
   const B = streetWorld(); const { scene, cam } = B;
+  const arch = new THREE.Group(); arch.position.set(0, 0, 3.0); scene.add(arch);
+  for (const x of [-2.2, 2.2]) arch.add(at(box(0.25, 3.6, 0.25, M(0xe8dcc4)), x, 1.8, 0));
+  const ws = sign('BIENVENUE À DJOROBITÉ', 4.4, 0.6, '#2a8a5a', '#fff4d0'); ws.position.set(0, 3.35, 0.13); arch.add(ws);
+  const wsb = sign('BIENVENUE À DJOROBITÉ', 4.4, 0.6, '#2a8a5a', '#fff4d0'); wsb.position.set(0, 3.35, -0.13); wsb.rotation.y = Math.PI; arch.add(wsb);
   const sg = sign('PORC AU FOUR', 2.2, 0.5); sg.position.set(-4.68, 2.4, -2.5); sg.rotation.y = Math.PI / 2; scene.add(sg);
   const sg2 = sign('BROCHETTES DE PORC', 2.6, 0.5, '#2a6ab8'); sg2.position.set(4.68, 2.3, -7.5); sg2.rotation.y = -Math.PI / 2; scene.add(sg2);
   const grills = [[-2.6, -2.4], [2.7, 1.2], [-2.7, -9.0]].map(([x, z]) => { const g = grill(0); g.position.set(x, 0, z); scene.add(g); for (let i = 0; i < 6; i++) { const s = skewer(); s.rotation.x = Math.PI / 2; s.position.set(x - 0.2 + (i % 3) * 0.2, 0.8, z - 0.1 + Math.floor(i / 3) * 0.2); scene.add(s); } return smoke(scene, [x, 0.9, z]); });
@@ -130,7 +134,7 @@ SETS.ville = () => {
       grills.forEach(f => f(t));
       scene.updateMatrixWorld(true);
       camKeys(cam, t, [
-        { t: 0, p: [0.5, 11, 9], l: [0, 0, -6], f: 50 }, { t: m1 - 0.02, p: [0.4, 7, 5.5], l: [0, 0.5, -4], f: 50 },
+        { t: 0, p: [0.3, 6.5, 12.5], l: [0, 2.2, 0], f: 50 }, { t: m1 - 0.02, p: [0.4, 7, 5.5], l: [0, 0.5, -4], f: 50 },
         { t: m1, p: [1.05, 1.6, 4.85], l: [2.2, 1.35, 3.0], f: 42 }, { t: m2 - 0.02, p: [1.1, 1.6, 4.75], l: [2.2, 1.35, 3.0], f: 42 },
         { t: m2, p: [-1.05, 1.55, 1.15], l: [-2.0, 1.3, -0.5], f: 42 }, { t: m3 - 0.02, p: [-1.08, 1.55, 1.1], l: [-2.0, 1.3, -0.5], f: 42 },
         { t: m3, p: [0.85, 1.15, -4.3], l: [1.6, 1.0, -6.0], f: 42 }, { t: C.s03 - 0.02, p: [0.87, 1.15, -4.35], l: [1.6, 1.0, -6.0], f: 42 },

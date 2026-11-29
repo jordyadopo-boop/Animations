@@ -1,4 +1,4 @@
-# « DANS CETTE VILLE, SI TU NE MANGES PAS DE PORC… » — Partie 1 — narrateur : Lionel (= Mr A)
+# « ICI, À DJOROBITÉ… » — Partie 1 — narrateur : Lionel (= Mr A)
 VOICES = {
     "lionel": dict(voice="fr-CH-FabriceNeural", rate="+22%", pitch="+4Hz"),
     "akassi": dict(voice="fr-FR-DeniseNeural", rate="-2%", pitch="-22Hz"),
@@ -10,7 +10,7 @@ SCRIPT = [
     ("scene", "ville"),
     ("pause", 0.3),
     ("cue", "s01"),
-    ("say", "lionel", "Dans cette ville, si tu passes une journée sans manger de porc, tu tombes malade. Et si tu en passes deux, tu meurs.", "neutral"),
+    ("say", "lionel", "Ici, à Djorobité, si tu passes une journée sans manger de porc, tu tombes malade. Et si tu en passes deux, tu meurs.", "neutral"),
     ("cue", "s02"),
     ("say", "lionel", "Alors tout le monde en mange. Le matin, le midi, le soir.", "neutral"),
     ("cue", "s03"),
