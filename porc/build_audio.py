@@ -163,6 +163,14 @@ async def main():
     sfx += noise_bed(sc["maladie"]["start"], sc["maladie"]["end"], 300, 2500, 0.006, 1, 1, 0.7)
     sfx += noise_bed(sc["file"]["start"], sc["file"]["end"], 200, 2200, 0.03, 0.8, 0.8, 0.6)    # foule
     sfx += noise_bed(sc["paquet"]["start"], cues["s21"], 200, 2200, 0.012, 0.6, 0.3, 0.5)
+    # les malades : toux, bourdon grave
+    def cough(at, vol=0.05):
+        for k in range(2 + int(rng.random() * 2)):
+            i0 = int((at + k * 0.28) * SR); L = int(SR * 0.22); i1 = min(N, i0 + L); x = np.arange(i1 - i0) / SR
+            sfx[i0:i1] += vol * np.exp(-x * 14) * bp(rng.standard_normal(i1 - i0), 250, 1800) * (1 - np.exp(-x * 200))
+    M0, M1 = sc["malades"]["start"], sc["malades"]["end"]
+    for k in range(14): cough(M0 + 0.3 + k * (M1 - M0 - 1) / 14 + rng.random() * 0.3, 0.035 + 0.03 * rng.random())
+    sfx += noise_bed(M0, M1, 200, 1500, 0.008, 0.8, 0.8, 0.5)
     for s_ in scenes[1:]: whoosh(s_["start"], 0.035, 0.7)
     venv = lp(np.abs(voice).astype(np.float64), 4)
     duck = 1 - 0.45 * np.clip(venv / 0.05, 0, 1)

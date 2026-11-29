@@ -279,6 +279,63 @@ SETS.maladie = () => {
   };
 };
 
+
+// ======================= 4b. LES MALADES : un jour sans porc, toute la ville tombe malade
+function sickify(h) { h.mats.skin.color.lerp(new THREE.Color(0x6a7a4a), 0.28); return h; }
+function sweat(h) { const d = new THREE.Mesh(new THREE.SphereGeometry(0.014, 8, 6), new THREE.MeshStandardMaterial({ color: 0xbfe6ff, roughness: 0.05, transparent: true, opacity: 0.85 })); d.scale.y = 1.4; d.position.set(0.09, 0.27, 0.15); h.neck.add(d); return d; }
+SETS.malades = () => {
+  const B = streetWorld(); const { scene, cam } = B;
+  B.hemi.intensity = 0.8; if (B.sun) { B.sun.intensity = 1.6; B.sun.color.set(0xe8e4dc); }
+  scene.background = null; scene.fog.color.set(0xc8c4b8);
+  // centre de sante
+  const cs = house(4.6, 3.2, 3, 0xf4f0e8); cs.position.set(-6.2, 0, -13); cs.rotation.y = Math.PI / 2; scene.add(cs);
+  const cross = new THREE.Group(); cross.add(at(box(0.5, 0.14, 0.05, M(0xd82a2a)), 0, 0, 0)); cross.add(at(box(0.14, 0.5, 0.05, M(0xd82a2a)), 0, 0, 0)); cross.position.set(-4.68, 3.0, -13); cross.rotation.y = Math.PI / 2; scene.add(cross);
+  const sgc = sign('CENTRE DE SANTÉ', 2.4, 0.42, '#ffffff', '#d82a2a'); sgc.position.set(-4.66, 2.35, -13); sgc.rotation.y = Math.PI / 2; scene.add(sgc);
+  const sgp = sign('PLUS DE PORC', 1.8, 0.4, '#ffffff', '#c8302a'); sgp.position.set(2.75, 1.25, 1.2); scene.add(sgp);
+  // les malades
+  const sick = [];
+  const add = (i, kind, x, z, ry, o = {}) => { const h = sickify(extra(i, o)); h.place(x, 0, z, ry); scene.add(h.root); const d = sweat(h); sick.push({ h, kind, i, d }); return h; };
+  // allonges sur les nattes devant le centre
+  for (let k = 0; k < 6; k++) { const mat = at(box(0.7, 0.03, 1.9, M([0xd8b060, 0xc85a3a, 0x3a8a6a][k % 3])), -3.4, 0.015, -10.2 - k * 1.05); mat.rotation.y = Math.PI / 2; scene.add(mat); add(60 + k, 'lie', -3.4, -10.2 - k * 1.05, Math.PI / 2); }
+  // assis par terre, le ventre serre
+  [[1.2, 2.6, -0.4], [-1.6, 0.4, 0.8], [2.2, -3.2, -0.9], [-0.9, -5.6, 0.3], [1.0, -7.4, -0.6]].forEach(([x, z, ry], k) => add(70 + k, 'sit', x, z, ry));
+  // debout, qui toussent
+  [[0.3, 4.2, 0.2], [-2.0, -1.8, 1.0], [2.6, -5.0, -1.2], [-0.4, -9.0, 0.5]].forEach(([x, z, ry], k) => add(80 + k, 'cough', x, z, ry));
+  // la file au centre de sante
+  for (let k = 0; k < 5; k++) add(90 + k, 'queue', -3.6 + 0.0, -14.6 - k * 0.6, -Math.PI / 2 + Math.PI);
+  // un banc avec un malade allonge (gros plan m03)
+  const bn = bench(); bn.position.set(2.4, 0, -1.0); bn.rotation.y = -Math.PI / 2; scene.add(bn);
+  const lay = add(99, 'bench', 2.4, -1.0, -Math.PI / 2, { top: 0x3a8ad8 });
+  const li = lionel(); scene.add(li.root);
+  return {
+    ...B, update(t) {
+      sick.forEach(({ h, kind, i, d }) => {
+        const c = Math.max(0, Math.sin(t * 3.3 + i * 1.9)) ** 6;
+        if (kind === 'lie') { h.root.rotation.set(-Math.PI / 2, 0, 0); h.root.rotation.order = 'YXZ'; h.root.rotation.y = Math.PI / 2; h.root.position.y = 0.16; h.pose({ aL: [0.1, 0.1], aR: [0.4 + 0.2 * c, 0.3], eR: 1.4, hp: 0.0 }); }
+        else if (kind === 'bench') { h.root.rotation.order = "XYZ"; h.root.rotation.set(-Math.PI / 2, 0, 0); h.root.position.set(2.4, 0.6, -0.25); h.pose({ aL: [0.1, 0.12], eL: 1.3, aR: [0.1, 0.12], eR: 1.3, hy: -0.7 }); }
+        else if (kind === 'sit') h.pose({ py: 0.14, lL: 1.45, lR: 1.45, kL: 0.15, kR: 0.15, aL: [0.7, 0.1], eL: 1.6, aR: [0.7, -0.05], eR: 1.6, lean: 0.25 + 0.15 * c, hp: 0.3 });
+        else { h.pose({ aR: [1.3 + 0.3 * c, 0.25], eR: 2.0, aL: [0.6, 0.1], eL: 1.5, lean: 0.15 + 0.4 * c, hp: 0.2 + 0.2 * c }); }
+        h.face(0.6 * c, 'sad', t);
+        d.position.y = 0.27 - ((t * 0.15 + i * 0.37) % 1) * 0.12;
+      });
+      // Lionel traverse la ville, en pleine forme
+      if (t >= C.m04 - 0.3) walkAlong(li, t, C.m04 - 0.3, 0.2, 5.0, 0.0, 0.0, 1.2); else li.place(0.2, 0, 5.0, Math.PI);
+      li.face(0, 'neutral', t); li.root.visible = t >= C.m04 - 0.3;
+      // les malades tournent la tete vers lui
+      if (t >= C.m04) sick.forEach(({ h, kind }) => { if (kind === 'sit' || kind === 'cough') { const dx = li.root.position.x - h.root.position.x, dz = li.root.position.z - h.root.position.z; h.neck.rotation.y = clamp(Math.atan2(dx, dz) - h.root.rotation.y, -1.1, 1.1) * sstep(C.m04, C.m04 + 0.6, t); } });
+      scene.updateMatrixWorld(true);
+      const m2b = C.m02 + (C.m03 - C.m02) * 0.45;
+      camKeys(cam, t, [
+        { t: SC.malades.start, p: [0.5, 6, 9], l: [0, 0, -4], f: 50 }, { t: C.m02 - 0.02, p: [0.4, 4.5, 6.5], l: [0, 0.3, -4], f: 50 },
+        { t: C.m02, p: [-1.2, 1.5, 6.0], l: [0.3, 1.2, 4.2], f: 42 }, { t: m2b - 0.02, p: [-1.15, 1.5, 5.9], l: [0.3, 1.2, 4.2], f: 42 },
+        { t: m2b, p: [-1.4, 2.2, -8.0], l: [-3.6, 0.6, -12.5], f: 46 }, { t: C.m03 - 0.02, p: [-1.5, 2.0, -8.4], l: [-3.6, 0.6, -12.5], f: 46 },
+        { t: C.m03, p: [1.3, 1.5, -0.9], l: [2.4, 0.72, -1.7], f: 40 }, { t: C.m04 - 0.02, p: [1.35, 1.45, -1.0], l: [2.4, 0.72, -1.7], f: 40 },
+        { t: C.m04, p: [0.2, 1.6, -1.6], l: [0.1, 1.3, 2.5], f: 44 }, { t: SC.malades.end, p: [0.15, 1.6, -1.9], l: [0.05, 1.3, 1.0], f: 44 },
+      ]);
+    }
+  };
+};
+
 // ======================= 5. LA FILE : toute la ville veut du poulet
 SETS.file = () => {
   const B = marketEnd(); const { scene, cam, ak, st } = B;
@@ -375,4 +432,4 @@ SETS.paquet = () => {
   };
 };
 
-const SHOTS = [['ville', 0, SC.maquis.start], ['maquis', SC.maquis.start, SC.etal.start], ['etal', SC.etal.start, SC.maladie.start], ['maladie', SC.maladie.start, SC.file.start], ['file', SC.file.start, SC.paquet.start], ['paquet', SC.paquet.start, 1e9]];
+const SHOTS = [['ville', 0, SC.maquis.start], ['maquis', SC.maquis.start, SC.etal.start], ['etal', SC.etal.start, SC.maladie.start], ['maladie', SC.maladie.start, SC.malades.start], ['malades', SC.malades.start, SC.file.start], ['file', SC.file.start, SC.paquet.start], ['paquet', SC.paquet.start, 1e9]];
