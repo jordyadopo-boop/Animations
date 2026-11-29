@@ -1,0 +1,12 @@
+node_modules/
+tts_cache/
+seg/
+stills/
+st2/
+st3/
+web/main.js
+build/mix_raw.f32
+__pycache__/
+render_all.log
+__pycache__/
+render_all.log
